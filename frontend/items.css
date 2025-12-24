@@ -825,28 +825,6 @@ body{
     }
 }
 
-/* @media (max-width: 768px) {
-    #navbar {
-      flex-wrap: wrap;
-      height: auto;
-      padding: 10px;
-      gap: 10px;
-    }
-  
-    .search-box {
-      width: 100%;
-      order: 3;
-    }
-  
-    .add-to-box {
-      order: 2;
-    }
-  
-    .logo-box {
-      order: 1;
-    }
-  } */
-
   @media (max-width: 1024px) {
     .main-container {
       flex-direction: column;
