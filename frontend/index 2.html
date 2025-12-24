@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crunchy || Snack Shop</title>
+    <!-- css for locomotive -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.css">
+    <!-- css for using sheryjs -->
+    <link rel="stylesheet" href="https://unpkg.com/sheryjs/dist/Shery.css" />
+    <link rel="stylesheet" href="index 2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+    <!-- container1 -->
+
+    <!-- navbar2 -->
+
+    <div id="navbar">
+        <input type="checkbox" id="check" name="" value="" />
+        <label for="check" id="checkbtn"><i class="fas fa-bars"></i> </label>
+        <div class="logo-box">Crunchy</div>
+        <ul>
+          <li class="item"><a href="index 2.html">Home</a></li>
+          <li class="item"><a href="index.html" id="section-link">Section</a></li>
+          <li class="item"><a href="contact.html">Contact</a></li>
+          <li class="item"><a href="feedback.html">Feedback</a></li>
+          <li class="item"><a href="about.html">About</a></li>
+    
+        </ul>
+        <div class="search-box">
+          <input
+            type="search"
+            id="search-product"
+            placeholder="Search product name here."
+          />
+        </div>
+         
+        <div class="dropdown">
+            <button onclick="toggleDropdown()"  class="dropbtn"></button>
+            <div id="myDropdown" class="dropdown-content">
+                <li class="item auth-item"><a href="login.html" id="login-link">Login</a></li>
+                <li class="item auth-item"><a href="signup.html" id="signup-link">Sign Up</a></li>
+                <li class="item auth-item" style="display: none;"><a href="#" id="logout-link" onclick="logout()">Logout</a></li>
+                <li class="item auth-item" style="display: none;"><span id="user-info"></span></li>
+            </div>
+          </div>
+
+      </div>
+
+    <!-- main-container -->
+    <div id="main-container">
+        <div class="dought1"></div>
+        <!-- main-container main-box -->
+        <div class="main-box">
+            <div class="box1">
+                <a href="login.html"> <img src="Images/lays1.png" alt=""></a>
+            </div>
+            <div class="box1">
+                <a href="login.html"><img src="Images/lays2.jpeg" alt=""></a>
+            </div>
+            <div class="box1">
+                <a href="login.html"><img src="Images/layss5.jpeg" alt=""></a>
+            </div>
+            <div class="box1">4</div>
+        </div>
+        <button class="pre" onclick="pre()">  
+            <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <button class="next" onclick="next()">  
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+    </div>
+    <!-- container2 -->
+    <div id="container2">
+        <!-- container2 .main-box -->
+        <div class="main-box">
+            <!-- #container2 .box1 -->
+            <div class="box1">
+                <h1 class="text1">L</h1>
+                <h1 class="text2">A</h1>
+                <h1 class="text3">Y</h1>
+                <h1 class="text4">S</h1>
+            </div>
+            <!-- #container2 .box2 -->
+            <div class="box2">
+                <div class="box2a">
+                    <h1 class="text1">TART</h1>
+                    <h1 class="text2">&</h1>
+                    <h1 class="text1">SMART</h1>
+                </div>
+                <div class="box2a">
+                    <h1 class="text1">MADE</h1>
+                    <h1 class="text1">WITH</h1>
+                    <h1 class="text1">PLANTS</h1>
+                </div>
+            </div>
+        </div>
+        <!-- container2 move-in -->
+        <div class="move-in">
+            <div class="moving">
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+            </div>
+            <div class="moving">
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+            </div>
+            <div class="moving">
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+            </div>
+        </div>
+    </div>
+    <!-- container3 -->
+    <div id="container3">
+        <div class="box1">
+            <img src="Images/lays5.webp" alt="">
+        </div>
+        <div class="box2">
+            <img src="Images/lays2-removebg-preview.png" alt="">
+        </div>
+        <div class="box3">
+            <img src="Images/lays9-removebg-preview.png" alt="">
+        </div>
+        <div class="box4">
+            <img src="Images/lays3-removebg-preview.png" alt="">
+        </div>
+    </div>
+    </div>
+    <!-- container4 -->
+    <div id="container4">
+        <!-- container4 .move-in2 -->
+        <div class="move-in2">
+            <div class="moving2">
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+            </div>
+            <div class="moving2">
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+            </div>
+            <div class="moving2">
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+            </div>
+        </div>
+    </div>
+    <!-- container5  -->
+    <div id="container5">
+        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis, numquam expedita et illo nostrum est?
+            Omnis facilis tempore eveniet atque animi, cumque rerum. Quaerat facilis, repudiandae excepturi illum
+            inventore molestiae esse vero impedit iste harum neque possimus hic ut omnis molestias, odio, voluptas quas.
+        </h3>
+    </div>
+    <!-- big-container -->
+    <div id="big-container">
+        <!-- big-container container6 -->
+        <div id="container6">
+            <p>chile limon</p>
+            <img src="Images/lays1-removebg-preview.png" alt="">
+            <a href="login.html"><button class="btn1">SHOP NOW</button></a>
+        </div>
+        <!-- big-container container7 -->
+        <div id="container7">
+            <p>tomato tango</p>
+            <img src="Images/lays8-removebg-preview.png" alt="">
+            <a href="login.html"><button class="btn1">SHOP NOW</button></a>
+        </div>
+        <!-- big-container container8 -->
+        <div id="container8">
+            <p> macho chilli</p>
+            <img src="Images/lays11-removebg-preview.png" alt="">
+            <a href="login.html"><button class="btn1">SHOP NOW</button></a>
+        </div>
+        <!-- big-container container9 -->
+        <div id="container9">
+            <p>classic</p>
+            <img src="./Images/p10-removebg-preview.png" alt="">
+            <a href="login.html"><button class="btn1">SHOP NOW</button></a>
+        </div>
+    </div>
+    <!-- container10 -->
+    <div id="container10">
+        <!-- container10 main-box -->
+        <div class="main-box">
+            <!-- container10 .main-box .box1 -->
+            <div class="box1">
+                <div class="box1a">
+                    <div class="leave1"></div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                </div>
+                <div class="box1b">
+                    <div class="leave2"></div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                </div>
+            </div>
+            <!-- container10 .main-box .box2 -->
+            <div class="box2">
+                <div class="box2a">
+                    <div class="box2a1">
+                        <div class="words1"><span class="text1">g</span><span class="text2">o</span><span
+                                class="text3">o</span><span class="text4">d</span></div>
+                    </div>
+                    <div class="box2a1">
+                        <div class="words2"><span class="text1">g</span><span class="text2">u</span><span
+                                class="text3">t</span></div>
+                    </div>
+                </div>
+            </div>
+            <!-- container10 .main-box .box3 -->
+            <div class="box3">
+                <div class="box3a">
+                    <div class="leave3"></div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                </div>
+                <div class="box3b">
+                    <div class="leave4"></div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- container11 -->
+    <div id="container11">
+        <!-- container11 .move-in -->
+        <div class="move-in">
+            <div class="moving">
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+            </div>
+            <div class="moving">
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+            </div>
+            <div class="moving">
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+            </div>
+        </div>
+    </div>
+    <!-- container12 -->
+    <div id="container12">
+        <!-- container12 main-box1 -->
+        <div class="main-box1">
+            <div class="box1">
+                <a href="login.html">
+                    <div class="box1a">
+                        <img src="Images/layss2.png" alt="">
+                        <div class="box1a1">
+                            <img src="Images/layss2-removebg-preview.png" alt="">
+                        </div>
+                    </div>
+                </a>
+                <div class="box1b">
+                    <h5>Flavour</h5>
+                    <h2>tomato tango</h2>
+                    <div class="slider1">
+                        <div class="side-slider"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="box1">
+                <a href="login.html">
+                    <div class="box1a">
+                        <img src="Images/layss3.png" alt="">
+                        <div class="box1a1">
+                            <img src="Images/layss3-removebg-preview.png" alt="">
+                        </div>
+                    </div>
+                </a>
+                <div class="box1b">
+                    <h5>Flavour</h5>
+                    <h2>magic masala</h2>
+                    <div class="slider1">
+                        <div class="side-slider"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="main-box1">
+            <div class="box1">
+                <a href="login.html">
+                    <div class="box1a">
+                        <img src="Images/layss4.jpeg" alt="">
+                        <div class="box1a1">
+                            <img src="Images/layss4-removebg-preview (2).png" alt="">
+                        </div>
+                    </div>
+                </a>
+                <div class="box1b">
+                    <h5>Flavour</h5>
+                    <h2>chile limon</h2>
+                    <div class="slider1">
+                        <div class="side-slider"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="box1">
+                <a href="login.html">
+                    <div class="box1a">
+                        <img src="Images/layss10.png" alt="">
+                        <div class="box1a1">
+                            <img src="Images/layss10-removebg-preview.png" alt="">
+                        </div>
+                    </div>
+                </a>
+                <div class="box1b">
+                    <h5>Flavour</h5>
+                    <h2>tangy treat</h2>
+                    <div class="slider1">
+                        <div class="side-slider"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- container12-add -->
+    <div id="container12-add"></div>
+    <!-- container13 -->
+    <div id="container13">
+        <!-- container13 .main-box1 -->
+        <div class="main-box1">
+            <h2>available on</h2>
+        </div>
+        <!-- container13 .main-box2 -->
+        <div class="main-box2">
+            <div class="box1">
+                <div class="box1a">
+                    <div class="logo1"><img src="Images/logo1-removebg-preview.png" alt=""></div>
+                    <div class="words">
+                        <div class="text1">S</div>
+                        <div class="text2">W</div>
+                        <div class="text2">I</div>
+                        <div class="text2">G</div>
+                        <div class="text2">G</div>
+                        <div class="text2">Y</div>
+                    </div>
+                </div>
+                <div class="box1a">
+                    <div class="logo1"><img src="Images/logo4-removebg-preview.png" alt=""></div>
+                    <div class="words">
+                        <div class="text3">a</div>
+                        <div class="text4">m</div>
+                        <div class="text4">a</div>
+                        <div class="text4">z</div>
+                        <div class="text4">o</div>
+                        <div class="text4">n</div>
+                    </div>
+                </div>
+            </div>
+            <div class="box1">
+                <div class="box1a">
+                    <div class="logo1"><img src="Images/logo5-removebg-preview.png" alt=""></div>
+                    <div class="words">
+                        <div class="text5">b</div>
+                        <div class="text6">i</div>
+                        <div class="text6">g</div>
+                        <div class="text7">b</div>
+                        <div class="text7">a</div>
+                        <div class="text7">s</div>
+                        <div class="text7">k</div>
+                        <div class="text7">e</div>
+                        <div class="text7">t</div>
+                    </div>
+                </div>
+                <div class="box1a">
+                    <div class="logo1"></div>
+                    <div class="words">
+                        <div class="text8">b</div>
+                        <div class="text9">l</div>
+                        <div class="text9">i</div>
+                        <div class="text9">n</div>
+                        <div class="text9">k</div>
+                        <div class="text10">i</div>
+                        <div class="text10">t</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="main-box3">
+            <h2>happy customers.</h2>
+        </div>
+    </div>
+    <!-- #container14 -->
+    <div id="container14">
+        <div class="back" id="backbtn">
+            <i class="fa-solid fa-arrow-left"></i>
+        </div>
+        <div class="main-box">
+            <div class="box1">
+                <div class="box1a">
+                    <p>" Lorem ipsum dolor, sit amet consectetur adipisicing elit. Illum obcaecati corrupti ipsa maxime.
+                        Sunt,</p>
+                    <h6>Priya Singh</h6>
+                </div>
+                <div class="box1b">
+                    <p>"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Illum obcaecati corrupti. Sunt,
+                        recusandae ratione in perspiciatis deserunt illo."</p>
+                    <h6>Amit Patil</h6>
+                </div>
+                <div class="box1c">
+                    <p>"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Soluta nostrum nihil, eveniet nobis
+                        impedit asperiores optio earum quia ex "</p>
+                    <h6>Riya Deshi</h6>
+                </div>
+                <div class="box1d">
+                    <p>"Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel ullam maiores nisi, placeat error
+                        quas!"</p>
+                    <h6>Rohit Jain</h6>
+                </div>
+                <div class="box1e">
+                    <p>"Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores porro magni nisi incidunt
+                        praesentium cupiditate dolorem odio. Beatae."</p>
+                    <h6>Rahul Gupta</h6>
+                </div>
+                <div class="box1f">
+                    <p>" Lorem ipsum dolor, sit amet consectetur adipisicing elit. Exercitationem impedit placeat, quasi
+                        earum nam sint sunt quia eligendi doloribus? "</p>
+                    <h6>Rishu Agrwal</h6>
+                </div>
+            </div>
+        </div>
+        <div class="next" id="nextbtn">
+            <i class="fa-solid fa-arrow-right"></i>
+        </div>
+    </div>
+    <!-- #container15 -->
+    <div id="container15">
+        <div class="move-in2">
+            <div class="moving2">
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+            </div>
+            <div class="moving2">
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+            </div>
+            <div class="moving2">
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+                <div class="box"></div>
+            </div>
+        </div>
+    </div>
+    <!-- container16 -->
+    <div id="container16">
+        <!-- container16 .main-box1 -->
+        <div class="main-box1">
+            <h1>Links</h1>
+            <a href="#">Home</a>
+            <a href="#">Home</a>
+            <a href="#">Home</a>
+            <a href="#">Home</a>
+        </div>
+        <!-- container16 .main-box2 -->
+        <div class="main-box2">
+            <div class="box2a">
+                <img src="Images/logo-lays.png" alt="">
+            </div>
+            <p>Returns</p>
+            <p>Privacy Policy</p>
+            <p>Terms and Conditions</p>
+            <h1>Get News & Offers</h1>
+            <p>Register & Get 25% Off</p>
+            <div class="box2b">
+                <input type="text" placeholder="Your email">
+                <button class="btn4">Enter</button>
+            </div>
+        </div>
+        <!-- container16 .main-box3 -->
+        <div class="main-box3">
+            <h1>About LAYS</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut officia deleniti rerum voluptas natus sit
+                iusto, eum nihil error ducimus aliquid nobis, minus in tempora et enim. Ea, temporibus quas!</p>
+            <div class="box3a">
+                <a href="#">
+                    <div class="circle1">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </a>
+                <a href="#">
+                    <div class="circle1">
+                        <i class="fa-brands fa-facebook"></i>
+                    </div>
+                </a>
+                <a href="#">
+                    <div class="circle1">
+                        <i class="fa-brands fa-twitter"></i>
+                    </div>
+                </a>
+                <a href="#">
+                    <div class="circle1">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+
+    </header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- gsap cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+        integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <!--  Gsap is needed for Basic Effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <!-- Scroll Trigger is needed for Scroll Effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Three.js is needed for 3d Effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.155.0/three.min.js"></script>
+
+    <!-- ControlKit is needed for Debug Panel -->
+    <script src="https://cdn.jsdelivr.net/gh/automat/controlkit.js@master/bin/controlKit.min.js"></script>
+
+    <!-- locomotive cdn..... -->
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.min.js"></script>
+
+    <script type="text/javascript" src="https://unpkg.com/sheryjs/dist/Shery.js"></script>
+
+    <script src="index 2.js"></script>
+    <script src="auth.js"></script>
+</body>
+
+</html>

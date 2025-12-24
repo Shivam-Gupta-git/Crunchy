@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Crunchy || Snack Shop</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="about.css" />
+  </head>
+  <body>
+    <!-- Navbar Section -->
+    <div id="navbar">
+      <input type="checkbox" id="check" name="" value="" />
+      <label for="check" id="checkbtn"><i class="fas fa-bars"></i> </label>
+      <div class="logo-box">LOGO</div>
+      <ul>
+        <li class="item"><a href="index 2.html">Home</a></li>
+        <li class="item"><a href="index.html">Section</a></li>
+        <li class="item"><a href="contact.html">Contact</a></li>
+        <li class="item"><a href="feedback.html">Feedback</a></li>
+        <li class="item"><a href="about.html">About</a></li>
+      </ul>
+      <div class="search-box">
+        <input
+          type="search"
+          id="search-product"
+          placeholder="Search product name here."
+        />
+      </div>
+      <div class="add-to-box">
+        <div class="wishlist">
+          <a href="wishlist.html"><i class="fa-solid fa-heart"></i></a>
+          <div class="wishlist-count"></div>
+        </div>
+        <div class="bag">
+          <a href="bag.html"><i class="fa-solid fa-bag-shopping"></i></a>
+          <div class="bag-count"></div>
+        </div>
+
+        <div class="dropdown">
+          <button onclick="toggleDropdown()" class="dropbtn"></button>
+          <div id="myDropdown" class="dropdown-content">
+            <li class="item auth-item">
+              <a href="login.html" id="login-link">Login</a>
+            </li>
+            <li class="item auth-item">
+              <a href="signup.html" id="signup-link">Sign Up</a>
+            </li>
+            <li class="item auth-item" style="display: none">
+              <a href="#" id="logout-link" onclick="logout()">Logout</a>
+            </li>
+            <li class="item auth-item" style="display: none">
+              <span id="user-info"></span>
+            </li>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <div class="about-container">
+      <div class="about-hero">
+        <h1>About Snack Shop</h1>
+        <p>Your Trusted Partner for Premium Snacks</p>
+      </div>
+
+      <div class="about-content">
+        <section class="about-section">
+          <div class="section-content">
+            <div class="text-content">
+              <h2>Our Story</h2>
+              <p>
+                Founded with a passion for quality and a commitment to customer
+                satisfaction, Snack Shop has been serving delicious snacks to
+                customers across the country. We believe that great snacks
+                should be accessible to everyone, which is why we've curated a
+                wide selection of premium products at affordable prices.
+              </p>
+              <p>
+                Our journey began with a simple mission: to bring the best
+                snacks to your doorstep. Over the years, we've grown from a
+                small local business to a trusted online platform, but our core
+                values remain the same - quality, freshness, and customer
+                satisfaction.
+              </p>
+            </div>
+            <div class="image-content">
+              <div class="image-placeholder">
+                <i class="fas fa-store"></i>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="about-section">
+          <div class="section-content reverse">
+            <div class="text-content">
+              <h2>Our Mission</h2>
+              <p>
+                To provide our customers with the highest quality snacks while
+                maintaining exceptional service standards. We strive to make
+                every shopping experience enjoyable, convenient, and memorable.
+              </p>
+              <ul class="mission-list">
+                <li>
+                  <i class="fas fa-check-circle"></i> Quality products at
+                  competitive prices
+                </li>
+                <li>
+                  <i class="fas fa-check-circle"></i> Fast and reliable delivery
+                  service
+                </li>
+                <li>
+                  <i class="fas fa-check-circle"></i> Excellent customer
+                  support
+                </li>
+                <li>
+                  <i class="fas fa-check-circle"></i> Sustainable and ethical
+                  business practices
+                </li>
+              </ul>
+            </div>
+            <div class="image-content">
+              <div class="image-placeholder">
+                <i class="fas fa-bullseye"></i>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="values-section">
+          <h2>Our Values</h2>
+          <div class="values-grid">
+            <div class="value-card">
+              <div class="value-icon">
+                <i class="fas fa-heart"></i>
+              </div>
+              <h3>Quality</h3>
+              <p>
+                We source only the finest ingredients and products to ensure
+                exceptional quality in every purchase.
+              </p>
+            </div>
+
+            <div class="value-card">
+              <div class="value-icon">
+                <i class="fas fa-users"></i>
+              </div>
+              <h3>Customer First</h3>
+              <p>
+                Your satisfaction is our priority. We go above and beyond to
+                ensure you have the best shopping experience.
+              </p>
+            </div>
+
+            <div class="value-card">
+              <div class="value-icon">
+                <i class="fas fa-shipping-fast"></i>
+              </div>
+              <h3>Fast Delivery</h3>
+              <p>
+                We understand the importance of timely delivery and work
+                tirelessly to get your orders to you quickly.
+              </p>
+            </div>
+
+            <div class="value-card">
+              <div class="value-icon">
+                <i class="fas fa-leaf"></i>
+              </div>
+              <h3>Sustainability</h3>
+              <p>
+                We're committed to sustainable practices and reducing our
+                environmental impact for future generations.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="stats-section">
+          <h2>Our Achievements</h2>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-number">10K+</div>
+              <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">500+</div>
+              <div class="stat-label">Products</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">50+</div>
+              <div class="stat-label">Cities Served</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">98%</div>
+              <div class="stat-label">Satisfaction Rate</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="team-section">
+          <h2>Why Choose Us</h2>
+          <div class="features-grid">
+            <div class="feature-item">
+              <i class="fas fa-shield-alt"></i>
+              <h3>Secure Shopping</h3>
+              <p>Your data and payments are always protected</p>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-undo"></i>
+              <h3>Easy Returns</h3>
+              <p>Hassle-free return policy within 7 days</p>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-headset"></i>
+              <h3>24/7 Support</h3>
+              <p>Our support team is always here to help</p>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-tags"></i>
+              <h3>Best Prices</h3>
+              <p>Competitive pricing with regular discounts</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="about.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feedback - Crunchy || Snack Shop</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="feedback.css" />
+  </head>
+  <body>
+    <!-- Navbar Section -->
+    <div id="navbar">
+      <input type="checkbox" id="check" name="" value="" />
+      <label for="check" id="checkbtn"><i class="fas fa-bars"></i> </label>
+      <div class="logo-box">LOGO</div>
+      <ul>
+        <li class="item"><a href="index 2.html">Home</a></li>
+        <li class="item"><a href="index.html">Section</a></li>
+        <li class="item"><a href="contact.html">Contact</a></li>
+        <li class="item"><a href="feedback.html">Feedback</a></li>
+        <li class="item"><a href="about.html">About</a></li>
+      </ul>
+      <div class="search-box">
+        <input
+          type="search"
+          id="search-product"
+          placeholder="Search product name here."
+        />
+      </div>
+      <div class="add-to-box">
+        <div class="wishlist">
+          <a href="wishlist.html"><i class="fa-solid fa-heart"></i></a>
+          <div class="wishlist-count"></div>
+        </div>
+        <div class="bag">
+          <a href="bag.html"><i class="fa-solid fa-bag-shopping"></i></a>
+          <div class="bag-count"></div>
+        </div>
+
+        <div class="dropdown">
+          <button onclick="toggleDropdown()" class="dropbtn"></button>
+          <div id="myDropdown" class="dropdown-content">
+            <li class="item auth-item">
+              <a href="login.html" id="login-link">Login</a>
+            </li>
+            <li class="item auth-item">
+              <a href="signup.html" id="signup-link">Sign Up</a>
+            </li>
+            <li class="item auth-item" style="display: none">
+              <a href="#" id="logout-link" onclick="logout()">Logout</a>
+            </li>
+            <li class="item auth-item" style="display: none">
+              <span id="user-info"></span>
+            </li>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feedback Section -->
+    <div class="feedback-container">
+      <div class="feedback-header">
+        <h1>Share Your Feedback</h1>
+        <p>Your opinion matters! Help us improve by sharing your experience with us.</p>
+      </div>
+
+      <div class="feedback-content">
+        <div class="feedback-form-wrapper">
+          <form class="feedback-form" id="feedback-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="rating">Overall Rating</label>
+              <div class="rating-stars">
+                <input type="radio" id="star5" name="rating" value="5" />
+                <label for="star5" class="star-label"><i class="fas fa-star"></i></label>
+                <input type="radio" id="star4" name="rating" value="4" />
+                <label for="star4" class="star-label"><i class="fas fa-star"></i></label>
+                <input type="radio" id="star3" name="rating" value="3" />
+                <label for="star3" class="star-label"><i class="fas fa-star"></i></label>
+                <input type="radio" id="star2" name="rating" value="2" />
+                <label for="star2" class="star-label"><i class="fas fa-star"></i></label>
+                <input type="radio" id="star1" name="rating" value="1" required />
+                <label for="star1" class="star-label"><i class="fas fa-star"></i></label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="category">Feedback Category</label>
+              <select id="category" name="category" required>
+                <option value="">Select a category</option>
+                <option value="product">Product Quality</option>
+                <option value="service">Customer Service</option>
+                <option value="delivery">Delivery Experience</option>
+                <option value="website">Website Experience</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="feedback">Your Feedback</label>
+              <textarea
+                id="feedback"
+                name="feedback"
+                rows="8"
+                placeholder="Please share your detailed feedback here..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-group checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" name="anonymous" />
+                <span>Submit anonymously</span>
+              </label>
+            </div>
+
+            <button type="submit" class="submit-btn">
+              <i class="fas fa-paper-plane"></i> Submit Feedback
+            </button>
+          </form>
+        </div>
+
+        <div class="feedback-info">
+          <div class="info-section">
+            <h2>Why Your Feedback Matters</h2>
+            <div class="info-item">
+              <i class="fas fa-check-circle"></i>
+              <p>Helps us improve our products and services</p>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-check-circle"></i>
+              <p>Enhances customer experience for everyone</p>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-check-circle"></i>
+              <p>Shapes our future product offerings</p>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-check-circle"></i>
+              <p>Builds a better shopping experience</p>
+            </div>
+          </div>
+
+          <div class="testimonials">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonial-card">
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "Amazing quality products and excellent customer service. Highly recommended!"
+              </p>
+              <p class="testimonial-author">- Priya S.</p>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "Fast delivery and fresh products. Will definitely order again!"
+              </p>
+              <p class="testimonial-author">- Rahul K.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="feedback.js"></script>
+  </body>
+</html>
+
