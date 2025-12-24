@@ -444,149 +444,67 @@ font-family: Inter, -apple-system, Helvetica, Arial, sans-serif;
 }
 
 
-#container16 {
-  height: auto;
-  width: 100%;
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  margin-top: 150px;
-  background-color: rgba(108, 224, 247, 0.639);
+
+@media (max-width: 1150px){
+  .main-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .bags-info-container {
+    width: 90%;
+    margin-top: 20px;
+  }
+  #container16 {
+    flex-direction: column;
+    align-items: center;
+  }
+  #container16 .main-box1,
+  #container16 .main-box2,
+  #container16 .main-box3 {
+    width: 90%;
+    align-items: center;
+    text-align: center;
+  }
 }
 
-/* #container16 .main-box1 & container16 .main-box2 & container16 .main-box3 */
-#container16 .main-box1,
-#container16 .main-box2,
-#container16 .main-box3 {
-  width: 30%;
-  height: 350px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
+@media (max-width: 768px) {
+  .bags-container{
+    width: 95%;
+  }
+  .bag-container {
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .image-container{
+   width: 70%;
+  }
+  .image-container img{
+    height: 100%;
+    width: 100%;
+  }
+  .info-contaner{
+    width: 40%;
+    height: 100%;
+  }
+  .company-name{
+    font-size: 13px;
+  }
+  .item-name{
+    font-size: 9px;
+  }
 
-#container16 .box2a {
-  height: 40px;
-  width: 90px;
-  /* border: 1px solid white; */
-  border-radius: 10px;
-}
+  .current-prise{
+    font-size: 15px;
+  }
+  .original-prise{
+    font-size: 12px;
+  }
+  .discount{
+    font-size: 10px;
+  }
 
-#container16 .box2a img {
-  height: 100%;
-  width: 100%;
-  object-fit: cover;
-  object-position: center;
-}
-
-#container16 .main-box2 p {
-  color: rgb(122, 11, 11);
-  margin-top: 10px;
-  font-size: 1vw;
-}
-
-#container16 .main-box2 h1 {
-  color: rgb(122, 11, 11);
-  margin-top: 30px;
-  font-size: 2vw;
-}
-
-#container16 .box2b {
-  height: 40px;
-  width: 90%;
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
-  margin-top: 10px;
-  border-radius: 10px;
-}
-
-#container16 .box2b input {
-  width: 250px;
-  height: 65%;
-  outline: none;
-  text-align: center;
-  box-shadow: 1px 2px 3px rgba(119, 117, 117, 0.286),
-      0px 0px 2px 3px rgba(170, 166, 166, 0.22),
-      inset 1px 2px 3px rgba(60, 59, 59, 0.278),
-      inset 0px 0px 2px 3px rgba(99, 97, 97, 0.527);
-  border-radius: 10px 0px 0px 10px;
-  border: none;
-}
-
-#container16 .btn4 {
-  height: 80%;
-  width: 100px;
-  border: none;
-  background-color: rgb(245, 204, 151);
-  border-radius: 0px 10px 10px 0px;
-  box-shadow: 1px 2px 3px rgba(48, 47, 47, 0.528),
-      0px 0px 2px 3px rgba(170, 166, 166, 0.487),
-      inset 1px 2px 3px rgba(41, 40, 40, 0.278),
-      inset 0px 0px 2px 3px rgba(31, 30, 30, 0.184);
-}
-
-#container16 .btn4:hover {
-  background-color: transparent;
-  color: rgb(122, 11, 11);
-  transition: all .5s;
-}
-
-#container16 .main-box3 h1 {
-  color: rgb(122, 11, 11);
-  font-size: 2vw;
-}
-
-#container16 .main-box3 p {
-  color: rgb(122, 11, 11);
-  text-align: start;
-  font-size: .8vw;
-  width: 65%;
-  margin-top: 10px;
-}
-
-#container16 .box3a {
-  width: 90%;
-  height: 60px;
-  margin-top: 20px;
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  gap: 20px;
-}
-
-#container16 .circle1 {
-  height: 6vh;
-  width: 3vw;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid rgb(111, 110, 110);
-  border-radius: 50%;
-  background-color: rgb(247, 199, 136);
-  box-shadow: 1px 2px 3px rgba(48, 47, 47, 0.528),
-      0px 0px 2px 3px rgba(170, 166, 166, 0.487),
-      inset 1px 2px 3px rgba(41, 40, 40, 0.278),
-      inset 0px 0px 2px 3px rgba(31, 30, 30, 0.184);
-}
-
-#container16 .circle1 i {
-  font-size: 2vw;
-  color: black;
-}
-
-#container16 .main-box1 h1 {
-  color: rgb(122, 11, 11);
-  font-size: 1.5vw;
-  text-decoration: underline;
-}
-
-#container16 .main-box1 a {
-  color: rgb(122, 11, 11);
-  font-size: 1vw;
-  text-decoration: none;
-  margin-top: 20px;
 }
 
